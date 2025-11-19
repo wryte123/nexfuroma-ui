@@ -20,7 +20,6 @@ export interface CollapseProps {
 
 export function defaultCollapseProps() {
   return {
-
     modelValue: () => [],
     accordion: false,
   } satisfies Required<InferVueDefaults<CollapseProps>>;
